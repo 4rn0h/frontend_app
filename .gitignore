@@ -1,0 +1,36 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore compiled files
+/build
+/public/static
+
+# Ignore editor files
+.vscode/
+.idea/
+
+# Ignore temporary files
+*.log
+*.tmp
+*.cache
+*.lock
+
+# Ignore React build outputs
+build/
+
+# Ignore IntelliJ IDEA files
+.idea/
+.iml
+.iml.lock
+
+# Ignore IntelliJ IDEA compiler and runtime
+*.class
+*.class.meta
+*.compiled
+
+# Ignore IntelliJ IDEA runtime and plugins
+.idea_modules/
+.idea_modules/*/.idea
+
+# Ignore IntelliJ IDEA runtime plugins
+.idea_modules/*/.idea
